@@ -11,7 +11,8 @@
 
    int main(int argc, char **argv) {
 
-   printf("Christopher Sparling\n");
+   printf("Christopher Sparling.\n");
+   printf("My major is computer engineering\n");
 
    return 0;
 
